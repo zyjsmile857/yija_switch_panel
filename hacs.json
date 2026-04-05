@@ -1,0 +1,8 @@
+{
+  "name": "Yija Switch Panel",
+  "content_in_root": false,
+  "render_readme": true,
+  "zip_release": false,
+  "domains": ["yija_switch_panel"],
+  "homeassistant": "2024.12.0"
+}
